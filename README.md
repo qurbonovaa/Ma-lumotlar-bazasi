@@ -1,4 +1,4 @@
-# Ma-lumotlar-bazasi
+# Ma'lumotlar-bazasi fanidan topshiriqlar majmuasi
 git init
 git add README.md
 git commit -m "first commit"
