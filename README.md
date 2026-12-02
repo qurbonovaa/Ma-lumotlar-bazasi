@@ -1,7 +1,13 @@
-# Ma'lumotlar-bazasi fanidan topshiriqlar majmuasi
-git init
-git add README.md
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/qurbonovaa/Ma-lumotlar-bazasi.git
-git push -u origin main
+# Kutubxona ORM Mini-Loyihasi
+
+Python va SQLAlchemy 2.0 yordamida yaratilgan «Kutubxona» ma'lumotlar bazasi modeli.
+
+## Modellar
+- `Author` — mualliflar (bir muallif — ko‘p kitob)
+- `Book` — kitoblar
+- `Reader` — kitobxonlar (bir kitobxon — ko‘p kitob)
+
+## Ishga tushirish
+```bash
+pip install -r requirements.txt
+python main.py
